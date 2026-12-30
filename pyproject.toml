@@ -10,7 +10,7 @@ dependencies = [
     "httpx==0.28.1",
     "huggingface-hub==2.0.0",
     "openai==3.10.0",
-    "pyarrow==25.0.1",
+    "pyarrow==26.0.1",
     "pydantic==2.13.5",
     "pydantic-ai-slim[anthropic,cerebras,groq,openai]==2.41.0",
     "system-one-adapter==0.2.1",
